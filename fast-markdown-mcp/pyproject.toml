@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "fast-markdown-mcp"
+name = "iflow-mcp_fast-markdown-mcp"
 version = "0.1.0"
 description = "Fast MCP server for markdown content management with automatic file monitoring"
 authors = [
